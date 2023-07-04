@@ -103,7 +103,7 @@ Link management is carried out via the `https://ina-jiffy-app.onrender.com/<shor
 
 ***
 
-When a short/custom URL is visited on any web client, Scissor confirms this link's existence in the database and then redirects the client to the original URL. In the database, the number of clicks for that route is then incremented by one.
+When a short/custom URL is visited on any web client, Ina-Jiffy confirms this link's existence in the database and then redirects the client to the original URL. In the database, the number of clicks for that route is then incremented by one.
 
 If the short URL does not exist, the 404 template is rendered instead.
 
